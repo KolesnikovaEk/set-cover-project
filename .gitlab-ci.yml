@@ -5,6 +5,8 @@ stages:
 
 test:
   stage: test
+  tags:
+    - common
   script:
     - python --version
     - pip install --upgrade pip
