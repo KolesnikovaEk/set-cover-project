@@ -1,5 +1,6 @@
 # Задача покрытия множества
 
+Файл pdf: project.pdf
 Ссылка на overleaf: https://www.overleaf.com/read/bzhkkcxqcfps#cba4a7
 
 ## Реализованные алгоритмы
